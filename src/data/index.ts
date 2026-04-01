@@ -1,5 +1,8 @@
 import { elixirRules } from "@/data/rules/elixir";
 import { ALRules } from "./rules/al";
+import { feishuDevRules } from "./rules/feishu-dev";
+import { industrialIoTF1Rules } from "./rules/industrial-iot-f1";
+import { openclawAgentDevRules } from "./rules/openclaw-agent-dev";
 import { androidRules } from "./rules/android";
 import { angularRules } from "./rules/angular";
 import { angularIonicFirebaseFirestoreRules } from "./rules/angular-ionic-firebase-firestore";
@@ -101,6 +104,7 @@ export const rules: Rule[] = [
   ...elixirRules,
   ...expoReactNativeRules,
   ...fastapiRules,
+  ...feishuDevRules,
   ...fastifyRules,
   ...flaskRules,
   ...flutterRules,
@@ -111,6 +115,7 @@ export const rules: Rule[] = [
   ...goRules,
   ...htmlAndCssRules,
   ...htmxRules,
+  ...industrialIoTF1Rules,
   ...ionicRules,
   ...angularIonicFirebaseFirestoreRules,
   ...javaRules,
@@ -124,6 +129,7 @@ export const rules: Rule[] = [
   ...nextjsRules,
   ...nuxtJsRules,
   ...onchainkitRules,
+  ...openclawAgentDevRules,
   ...pixiJsRules,
   ...pythonRules,
   ...railsRules,
